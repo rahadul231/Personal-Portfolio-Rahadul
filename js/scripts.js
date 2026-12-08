@@ -1,7 +1,7 @@
 /* Resume sidebar behavior adapted from Start Bootstrap Resume, MIT. */
 document.addEventListener('DOMContentLoaded',()=>{
  const root=document.documentElement;
- const update=()=>{const light=root.dataset.theme==='light';document.querySelectorAll('.theme-toggle').forEach(b=>{b.setAttribute('aria-pressed',String(light));b.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');b.querySelector('.theme-symbol').textContent=light?'☾':'☀';b.querySelector('.theme-label').textContent=light?'Dark mode':'Light mode';});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#F8FAFC':'#0A192F');};
+ const update=()=>{const light=root.dataset.theme==='light';document.querySelectorAll('.theme-toggle').forEach(b=>{b.setAttribute('aria-checked',String(!light));b.title=light?'Switch to dark theme':'Switch to light theme';});document.querySelector('meta[name="theme-color"]')?.setAttribute('content',light?'#F8FAFC':'#0A192F');};
  update();
  document.querySelectorAll('.theme-toggle').forEach(b=>b.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('rahadul-portfolio-theme',root.dataset.theme);}catch(e){}update();}));
  const toggle=document.querySelector('.navbar-toggler'),panel=document.getElementById('navbarResponsive');
