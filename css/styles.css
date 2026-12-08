@@ -18,13 +18,11 @@
 .certificate-filters{display:flex;gap:8px;flex-wrap:wrap;margin:1.4rem 0 .75rem}.certificate-filter{background:transparent;color:var(--muted);border:1px solid var(--border);border-radius:8px;padding:7px 13px;font-weight:600;font-size:.84rem}.certificate-filter:hover,.certificate-filter.active{color:var(--accent);border-color:var(--accent);background:var(--panel)}.certificate-count,.certificate-date,.certificate-note{color:var(--muted);font-size:.85rem}.certificate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}.certificate-grid .certificate-card{margin:0;transition:transform .2s,border-color .2s}.certificate-card:hover{transform:translateY(-3px);border-color:var(--accent)}.certificate-card[hidden]{display:none!important}.credential-status{font-weight:700;color:var(--accent);font-size:.8rem;text-align:right}.certificate-card .organization{margin:.6rem 0 .3rem}.certificate-card p:last-child{font-size:.92rem}.certificate-note{margin-top:1.3rem}.activity-timeline{margin-top:1.8rem}
 
 /* Persistent theme control and CV portrait */
-.floating-theme{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:1100;background:var(--sidebar);border-color:var(--accent);box-shadow:0 4px 20px #0003;white-space:nowrap}
-.floating-theme:hover{background:var(--panel)}
-.site-footer,.subpage .privacy{padding-bottom:5rem}
+
 .cv-page .cv-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1.2rem}
 .cv-header-copy{min-width:0;flex:1;overflow-wrap:anywhere}
 .cv-portrait{width:clamp(90px,18vw,145px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border:1px solid var(--border);border-radius:6px;background:white}
-@media(max-width:575px){.cv-page .cv-header{gap:.75rem}.cv-page .cv-header h1{font-size:clamp(1.5rem,6vw,2rem)}.cv-portrait{width:88px}.floating-theme{right:12px;bottom:12px;padding:8px 12px}}
+@media(max-width:575px){.cv-page .cv-header{gap:.75rem}.cv-page .cv-header h1{font-size:clamp(1.5rem,6vw,2rem)}.cv-portrait{width:88px}}
 @page{size:A4 portrait;margin:12mm 13mm}
 @media print{
  html,body{background:#fff!important;color:#111!important;min-height:0!important}
@@ -42,3 +40,19 @@
  .cv-page a{color:#111!important;text-decoration:none;overflow-wrap:anywhere}
  .cv-page .subpage-top,.cv-page .privacy,.cv-page .theme-toggle{display:none!important}
 }
+
+/* Theme controls: visible beside mobile menu and in desktop sidebar */
+#sideNav .mobile-nav-actions{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}
+#sideNav .mobile-theme{width:44px;height:44px;padding:0;flex:none;background:var(--sidebar);border-color:var(--border)}
+#sideNav .mobile-theme .theme-symbol{font-size:1.3rem;line-height:1}
+#sideNav .mobile-theme .theme-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#sideNav .navbar-toggler{width:44px;height:44px;padding:0;flex:none;display:grid;place-items:center}
+#sideNav .navbar-brand{min-width:0;flex:1;white-space:normal;line-height:1.2}
+#sideNav .brand-name{min-width:0;overflow-wrap:normal}
+#sideNav .nav-bottom{display:none}
+#sideNav .nav-link.active,#sideNav .nav-link:hover,#sideNav .nav-link:focus-visible{color:var(--accent)!important;background:var(--panel)}
+.subpage .subpage-top{position:sticky;top:0;z-index:1000;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--border)}
+.subpage .subpage-theme{margin-left:auto;flex:none;background:var(--sidebar)}
+@media(max-width:991.98px){#sideNav{gap:8px;padding:10px 14px;flex-wrap:wrap}#sideNav .navbar-brand{font-size:clamp(.8rem,3.7vw,1rem);gap:7px}#sideNav .img-profile{width:36px;height:36px;flex:none}#sideNav .nav-panel{flex:0 0 100%}#sideNav .nav-bottom{display:none}}
+@media(min-width:992px){#sideNav .mobile-nav-actions{display:none}#sideNav .navbar-brand{flex:none}#sideNav .nav-bottom{display:block;text-align:center;margin-top:12px;flex:none}#sideNav .desktop-theme{background:var(--sidebar)}}
+@media print{.subpage .subpage-top,.theme-toggle{display:none!important}}
