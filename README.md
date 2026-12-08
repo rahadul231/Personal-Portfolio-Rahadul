@@ -18,3 +18,6 @@ In repository Settings → Pages, select Deploy from a branch, main, / (root), t
 
 ## Attribution
 Layout adapted from [Start Bootstrap Resume](https://github.com/StartBootstrap/startbootstrap-resume), v7.0.6, copyright 2013–2023 Start Bootstrap, MIT license. See LICENSE-TEMPLATE.
+
+## Certificate collection
+Ten certificate records transcribed from owner-supplied documents, filterable by awards, training, participation and volunteering. Original scans are not published to avoid exposing personal identifiers and family information. Dates not stated in a certificate are omitted.
