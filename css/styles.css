@@ -21,7 +21,7 @@
 
 .cv-page .cv-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1.2rem}
 .cv-header-copy{min-width:0;flex:1;overflow-wrap:anywhere}
-.cv-portrait{width:clamp(90px,18vw,145px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border:1px solid var(--border);border-radius:6px;background:white}
+.cv-portrait{width:clamp(90px,18vw,145px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border:1.5px solid var(--muted);border-radius:0;background:white}
 @media(max-width:575px){.cv-page .cv-header{gap:.75rem}.cv-page .cv-header h1{font-size:clamp(1.5rem,6vw,2rem)}.cv-portrait{width:88px}}
 @page{size:A4 portrait;margin:12mm 13mm}
 @media print{
@@ -30,7 +30,7 @@
  .cv-page main{width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
  .cv-page .cv-header{display:flex!important;align-items:flex-start;gap:7mm;break-inside:avoid;margin:0 0 4mm}
  .cv-page .cv-header-copy{flex:1;min-width:0}
- .cv-page .cv-portrait{width:31mm!important;height:31mm!important;object-fit:contain;border:0;border-radius:0;display:block!important}
+ .cv-page .cv-portrait{width:31mm!important;height:31mm!important;object-fit:contain;border:0.75pt solid #333!important;border-radius:0;display:block!important}
  .cv-page h1{font-family:Arial,sans-serif;font-size:23pt;line-height:1.15;margin:0 0 2mm;color:#111!important}
  .cv-page h2{font-family:Arial,sans-serif;font-size:12pt;margin:0 0 1.5mm;break-after:avoid;letter-spacing:0}
  .cv-page section{padding:2.4mm 0;border-top:0.5pt solid #999;break-inside:auto}
